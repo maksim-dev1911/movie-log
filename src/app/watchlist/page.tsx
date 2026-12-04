@@ -2,7 +2,7 @@ import React from 'react';
 
 const WatchList = () => {
     return (
-        <h1>My Watch List</h1>
+        <h1>My watch List</h1>
     );
 };
 
