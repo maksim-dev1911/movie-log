@@ -16,6 +16,7 @@ export function NavLink({ href, label }: NavLinkProps) {
     return (
         <Link
             href={href}
+            aria-current="page"
             className={cn(
                 "text-sm transition-colors",
                 active
