@@ -1,10 +1,12 @@
+import React from 'react';
 
-export default function Home() {
-  return (
-    <div>
-      <h1 className="text-white font-bold p-5 text-3xl">
-        Movie Log
-      </h1>
-    </div>
-  );
-}
+const Home = () => {
+    return (
+        <div>
+            <h1 className="text-3xl font-bold mb-2">Popular movies</h1>
+            <p className="text-muted-foreground">Тут буде список популярних фільмів.</p>
+        </div>
+    );
+};
+
+export default Home;
