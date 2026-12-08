@@ -20,7 +20,7 @@ const NotFound = () => {
         href="/"
         className={cn(
           buttonVariants({ size: "lg" }),
-          "mt-6 h-10 rounded-md bg-[#ffcc00] px-4 text-black hover:bg-[#e6b800]",
+          "mt-6 h-10 rounded-md bg-primary px-4 text-black hover:bg-primary",
         )}
       >
         Back to Home
