@@ -10,7 +10,7 @@ const links = [
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background">
-      <div className="mx-auto flex h-14 w-full max-w-[1280px] items-center justify-between px-4 sm:px-10">
+      <div className="mx-auto flex h-14 w-full max-w-[1280px] items-center justify-between px-4 sm:px-10 md:h-16">
         <nav className="flex items-center gap-6">
           <Link
             href="/"
