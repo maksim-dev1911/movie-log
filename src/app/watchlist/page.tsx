@@ -1,9 +1,7 @@
-import React from 'react';
+import React from "react";
 
 const WatchList = () => {
-    return (
-        <h1>My watch List</h1>
-    );
+  return <h1>My watch List</h1>;
 };
 
 export default WatchList;
