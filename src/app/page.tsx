@@ -5,7 +5,7 @@ const Home = () => {
     <div>
       <h1 className="mb-2 text-3xl font-bold">Popular movies</h1>
       <p className="text-muted-foreground">
-        Тут буде список популярних фільмів.
+        Here will be a list of popular movies.
       </p>
     </div>
   );
