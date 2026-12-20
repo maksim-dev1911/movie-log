@@ -1,11 +1,13 @@
 import { MovieCard } from "@/features/movies/components/movie-card";
 import { PopularMoviesGrid } from "@/features/movies/components/popular-movies-grid";
-import { samplePopularMovies } from "@/features/movies/sample-popular-movies";
+import { getPopularMovies } from "@/features/movies/movies.service";
 
 const Home = async () => {
+  const movies = await getPopularMovies();
+
   return (
     <PopularMoviesGrid>
-      {samplePopularMovies.map((movie) => (
+      {movies.map((movie) => (
         <MovieCard key={movie.id} movie={movie} />
       ))}
     </PopularMoviesGrid>
