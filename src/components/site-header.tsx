@@ -10,11 +10,11 @@ const links = [
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background">
-      <div className="mx-auto flex h-14 w-full max-w-[1280px] items-center justify-between px-4 sm:px-10 md:h-16">
+      <div className="mx-auto flex h-14 w-full max-w-[1280px] items-center justify-between px-4 sm:h-16 sm:px-10">
         <nav className="flex items-center gap-6">
           <Link
             href="/"
-            className="text-[15px] font-bold tracking-tight text-foreground"
+            className="text-lg font-bold tracking-tight text-foreground"
           >
             MovieLog
           </Link>
@@ -24,7 +24,11 @@ export function SiteHeader() {
             ))}
           </div>
         </nav>
-        <Button variant="outline" size="sm">
+        <Button
+          variant="outline"
+          size="sm"
+          className="h-9 rounded-md px-3 text-sm dark:bg-transparent"
+        >
           Sign in
         </Button>
       </div>
