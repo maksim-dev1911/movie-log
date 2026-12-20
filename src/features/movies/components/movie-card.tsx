@@ -33,7 +33,7 @@ export function MovieCard({ movie }: MovieCardProps) {
       <CardContent className="p-3">
         <h2 className="text-sm leading-5 font-semibold">{movie.title}</h2>
         <p className="text-sm text-muted-foreground">
-          {movie.releaseDate ?? "—"}
+          {movie.releaseYear ?? "—"}
         </p>
       </CardContent>
     </Card>
